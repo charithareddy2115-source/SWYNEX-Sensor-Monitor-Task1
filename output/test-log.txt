@@ -1,0 +1,20 @@
+Python 3.13.18
+
+$ python src/sensor_interface.py input/practice-data.csv output/processed-data.csv
+valid=24 rejected=0 alarms=13
+exit code: 0
+
+$ python src/sensor_interface.py tests/synthetic_missing_value.csv
+valid=0 rejected=1 alarms=0
+REJECTED SAMPLE-9001: value is missing
+exit code: 0
+
+$ python src/sensor_interface.py tests/synthetic_empty.csv
+ERROR: file is empty or header does not match the interface
+exit code: 1
+
+$ python src/sensor_interface.py tests/synthetic_out_of_range.csv
+valid=0 rejected=1 alarms=0
+REJECTED SAMPLE-9002: value=150 is outside 0 to 100
+exit code: 0
+

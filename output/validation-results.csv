@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"24 valid, 0 rejected","valid=24 rejected=0 alarms=13",PASS,"test-log.txt, run 1"
+T02,Missing or empty input,"Blank value rejected; empty file stops with an error","SAMPLE-9001 rejected (value is missing); empty file gave ERROR, exit code 1",PASS,"test-log.txt, runs 2 and 3"
+T03,Constraint violation,"value=150 rejected (allowed 0 to 100)","SAMPLE-9002 rejected: value=150 is outside 0 to 100",PASS,"test-log.txt, run 4"
